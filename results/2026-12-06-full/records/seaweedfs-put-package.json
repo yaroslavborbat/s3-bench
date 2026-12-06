@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/seaweedfs-put-package-put-1MiB-c1.json.zst"
+  ],
+  "backend": "seaweedfs",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T18:31:21.436165+00:00",
+  "log": "logs/seaweedfs-put-package-put-1MiB-c1.log",
+  "parameters": {
+    "batch": "1",
+    "bucket": "s3-bench-warp",
+    "concurrent": "1",
+    "duration": "30s",
+    "endpoint": "seaweedfs:8333",
+    "extra_args": [],
+    "objects": "0",
+    "op": "put",
+    "size": "1MiB"
+  },
+  "scenario": "put-package",
+  "started_at": "2026-12-06T18:30:44.720915+00:00",
+  "status": "completed"
+}

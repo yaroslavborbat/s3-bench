@@ -1,0 +1,18 @@
+
+
+Skipping PUT too few samples. Longer benchmark run required for reliable results.
+
+
+──────────────────────────────────
+
+Report: STAT (34364 reqs). Ran Duration: 27s, starting 18:11:30 UTC
+ * Objects per request: 1. Concurrency: 1.
+ * Average: 1130.87 obj/s (27s)
+ * Reqs: Avg: 0.8ms, 50%: 0.8ms, 90%: 1.2ms, 99%: 1.6ms, Fastest: 0.2ms, Slowest: 7.3ms, StdDev: 0.3ms
+
+Throughput, split into 27 x 1s:
+ * Fastest: 1368.54 obj/s (1s, starting 18:11:52 UTC)
+ * 50% Median: 1160.73 obj/s (1s, starting 18:11:47 UTC)
+ * Slowest: 688.75 obj/s (1s, starting 18:11:41 UTC)
+
+

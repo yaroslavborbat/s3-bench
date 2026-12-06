@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/minio-mixed-package-mixed-1MiB-c8.json.zst"
+  ],
+  "backend": "minio",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T19:00:33.170826+00:00",
+  "log": "logs/minio-mixed-package-mixed-1MiB-c8.log",
+  "parameters": {
+    "batch": "1",
+    "bucket": "s3-bench-warp",
+    "concurrent": "8",
+    "duration": "30s",
+    "endpoint": "minio:9000",
+    "extra_args": [],
+    "objects": "256",
+    "op": "mixed",
+    "size": "1MiB"
+  },
+  "scenario": "mixed-package",
+  "started_at": "2026-12-06T18:59:57.054422+00:00",
+  "status": "completed"
+}

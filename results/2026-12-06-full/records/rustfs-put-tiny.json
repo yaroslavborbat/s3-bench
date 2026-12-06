@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/rustfs-put-tiny-put-256B-c1.json.zst"
+  ],
+  "backend": "rustfs",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T18:00:55.923845+00:00",
+  "log": "logs/rustfs-put-tiny-put-256B-c1.log",
+  "parameters": {
+    "batch": "1",
+    "bucket": "s3-bench-warp",
+    "concurrent": "1",
+    "duration": "30s",
+    "endpoint": "rustfs:9000",
+    "extra_args": [],
+    "objects": "0",
+    "op": "put",
+    "size": "256B"
+  },
+  "scenario": "put-tiny",
+  "started_at": "2026-12-06T17:52:01.092751+00:00",
+  "status": "completed"
+}

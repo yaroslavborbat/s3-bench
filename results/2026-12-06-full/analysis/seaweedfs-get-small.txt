@@ -1,0 +1,14 @@
+
+
+Report: GET (17929 reqs). Ran Duration: 27s, starting 18:35:05 UTC
+ * Objects per request: 1. Size: 4096 bytes. Concurrency: 1.
+ * Average: 2.34 MiB/s, 598.83 obj/s (27s)
+ * Reqs: Avg: 1.7ms, 50%: 1.7ms, 90%: 2.2ms, 99%: 2.8ms, Fastest: 0.8ms, Slowest: 6.3ms, StdDev: 0.4ms
+ * TTFB: Avg: 2ms, Best: 1ms, 25th: 1ms, Median: 2ms, 75th: 2ms, 90th: 2ms, 99th: 3ms, Worst: 6ms StdDev: 0s
+
+Throughput, split into 27 x 1s:
+ * Fastest: 2.6MiB/s, 668.06 obj/s (1s, starting 18:35:29 UTC)
+ * 50% Median: 2.3MiB/s, 596.26 obj/s (1s, starting 18:35:16 UTC)
+ * Slowest: 1923.9KiB/s, 480.97 obj/s (1s, starting 18:35:12 UTC)
+
+

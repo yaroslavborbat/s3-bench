@@ -1,0 +1,14 @@
+ Container s3-bench-warp-run-82c77d987475 Creating 
+ Container s3-bench-warp-run-82c77d987475 Created 
+
+Report: GET. Concurrency: 1. Ran: 27s
+ * Average: 127.52 MiB/s, 127.52 obj/s
+ * Reqs: Avg: 7.8ms, 50%: 7.6ms, 90%: 10.3ms, 99%: 15.4ms, Fastest: 2.7ms, Slowest: 31.0ms, StdDev: 2.2ms
+ * TTFB: Avg: 5ms, Best: 2ms, 25th: 4ms, Median: 5ms, 75th: 6ms, 90th: 7ms, 99th: 10ms, Worst: 26ms StdDev: 2ms
+
+Throughput, split into 27 x 1s:
+ * Fastest: 172.4MiB/s, 172.42 obj/s
+ * 50% Median: 121.4MiB/s, 121.42 obj/s
+ * Slowest: 113.7MiB/s, 113.68 obj/s
+
+

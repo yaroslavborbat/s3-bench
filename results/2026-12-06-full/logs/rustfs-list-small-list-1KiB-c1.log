@@ -1,0 +1,14 @@
+ Container s3-bench-warp-run-9079497b918d Creating 
+ Container s3-bench-warp-run-9079497b918d Created 
+
+Report: LIST. Concurrency: 1. Ran: 27s
+ * Average: 10101.46 obj/s
+ * Reqs: Avg: 99.6ms, 50%: 96.4ms, 90%: 109.3ms, 99%: 150.7ms, Fastest: 87.9ms, Slowest: 247.1ms, StdDev: 11.9ms
+ * TTFB: Avg: 10ms, Best: 8ms, 25th: 9ms, Median: 9ms, 75th: 10ms, 90th: 11ms, 99th: 17ms, Worst: 31ms StdDev: 2ms
+
+Throughput, split into 27 x 1s:
+ * Fastest: 10777.16 obj/s
+ * 50% Median: 10451.07 obj/s
+ * Slowest: 8307.01 obj/s
+
+

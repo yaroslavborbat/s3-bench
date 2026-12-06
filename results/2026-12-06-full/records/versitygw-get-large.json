@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/versitygw-get-large-get-16MiB-c1.json.zst"
+  ],
+  "backend": "versitygw",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T18:46:18.842122+00:00",
+  "log": "logs/versitygw-get-large-get-16MiB-c1.log",
+  "parameters": {
+    "batch": "1",
+    "bucket": "s3-bench-warp",
+    "concurrent": "1",
+    "duration": "30s",
+    "endpoint": "versitygw:7070",
+    "extra_args": [],
+    "objects": "32",
+    "op": "get",
+    "size": "16MiB"
+  },
+  "scenario": "get-large",
+  "started_at": "2026-12-06T18:45:35.995705+00:00",
+  "status": "completed"
+}

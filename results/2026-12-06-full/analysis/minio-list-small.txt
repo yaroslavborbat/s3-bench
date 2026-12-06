@@ -1,0 +1,14 @@
+
+
+Report: LIST (240 reqs). Ran Duration: 27s, starting 18:56:18 UTC
+ * Objects per request: 1000. Concurrency: 1.
+ * Average: 7958.06 obj/s (27s)
+ * Reqs: Avg: 124.4ms, 50%: 123.6ms, 90%: 130.7ms, 99%: 161.3ms, Fastest: 115.3ms, Slowest: 239.4ms, StdDev: 8.8ms
+ * TTFB: Avg: 8ms, Best: 7ms, 25th: 7ms, Median: 8ms, 75th: 9ms, 90th: 10ms, 99th: 14ms, Worst: 19ms StdDev: 1ms
+
+Throughput, split into 27 x 1s:
+ * Fastest: 8352.26 obj/s (1s, starting 18:56:22 UTC)
+ * 50% Median: 8088.21 obj/s (1s, starting 18:56:27 UTC)
+ * Slowest: 5363.21 obj/s (1s, starting 18:56:37 UTC)
+
+

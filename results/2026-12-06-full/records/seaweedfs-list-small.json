@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/seaweedfs-list-small-list-1KiB-c1.json.zst"
+  ],
+  "backend": "seaweedfs",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T18:38:18.365729+00:00",
+  "log": "logs/seaweedfs-list-small-list-1KiB-c1.log",
+  "parameters": {
+    "batch": "1",
+    "bucket": "s3-bench-warp",
+    "concurrent": "1",
+    "duration": "30s",
+    "endpoint": "seaweedfs:8333",
+    "extra_args": [],
+    "objects": "1000",
+    "op": "list",
+    "size": "1KiB"
+  },
+  "scenario": "list-small",
+  "started_at": "2026-12-06T18:37:38.741529+00:00",
+  "status": "completed"
+}

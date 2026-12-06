@@ -1,0 +1,13 @@
+
+
+Report: PUT (2907 reqs). Ran Duration: 27s, starting 18:41:51 UTC
+ * Objects per request: 1. Size: 1048576 bytes. Concurrency: 1.
+ * Average: 96.85 MiB/s, 96.85 obj/s (27s)
+ * Reqs: Avg: 10.1ms, 50%: 9.9ms, 90%: 11.5ms, 99%: 13.8ms, Fastest: 7.7ms, Slowest: 36.8ms, StdDev: 1.3ms
+
+Throughput, split into 27 x 1s:
+ * Fastest: 107.7MiB/s, 107.68 obj/s (1s, starting 18:42:13 UTC)
+ * 50% Median: 97.2MiB/s, 97.15 obj/s (1s, starting 18:41:53 UTC)
+ * Slowest: 83.6MiB/s, 83.57 obj/s (1s, starting 18:41:52 UTC)
+
+

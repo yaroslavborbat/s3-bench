@@ -1,0 +1,14 @@
+ Container s3-bench-warp-run-d22fc127949d Creating 
+ Container s3-bench-warp-run-d22fc127949d Created 
+
+Report: GET. Concurrency: 1. Ran: 27s
+ * Average: 292.76 MiB/s, 292.76 obj/s
+ * Reqs: Avg: 3.4ms, 50%: 3.3ms, 90%: 4.2ms, 99%: 5.3ms, Fastest: 2.3ms, Slowest: 16.6ms, StdDev: 0.6ms
+ * TTFB: Avg: 3ms, Best: 2ms, 25th: 2ms, Median: 3ms, 75th: 3ms, 90th: 3ms, 99th: 4ms, Worst: 15ms StdDev: 1ms
+
+Throughput, split into 27 x 1s:
+ * Fastest: 320.1MiB/s, 320.12 obj/s
+ * 50% Median: 296.4MiB/s, 296.42 obj/s
+ * Slowest: 243.3MiB/s, 243.32 obj/s
+
+

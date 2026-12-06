@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/minio-delete-batch-delete-1KiB-c1.json.zst"
+  ],
+  "backend": "minio",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T18:59:56.838668+00:00",
+  "log": "logs/minio-delete-batch-delete-1KiB-c1.log",
+  "parameters": {
+    "batch": "100",
+    "bucket": "s3-bench-warp",
+    "concurrent": "1",
+    "duration": "30s",
+    "endpoint": "minio:9000",
+    "extra_args": [],
+    "objects": "10000",
+    "op": "delete",
+    "size": "1KiB"
+  },
+  "scenario": "delete-batch",
+  "started_at": "2026-12-06T18:58:12.272280+00:00",
+  "status": "completed"
+}

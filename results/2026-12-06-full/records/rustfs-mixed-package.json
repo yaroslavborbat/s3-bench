@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/rustfs-mixed-package-mixed-1MiB-c8.json.zst"
+  ],
+  "backend": "rustfs",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T18:28:59.716891+00:00",
+  "log": "logs/rustfs-mixed-package-mixed-1MiB-c8.log",
+  "parameters": {
+    "batch": "1",
+    "bucket": "s3-bench-warp",
+    "concurrent": "8",
+    "duration": "30s",
+    "endpoint": "rustfs:9000",
+    "extra_args": [],
+    "objects": "256",
+    "op": "mixed",
+    "size": "1MiB"
+  },
+  "scenario": "mixed-package",
+  "started_at": "2026-12-06T18:28:08.794831+00:00",
+  "status": "completed"
+}

@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/versitygw-list-small-list-1KiB-c1.json.zst"
+  ],
+  "backend": "versitygw",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T18:47:40.353579+00:00",
+  "log": "logs/versitygw-list-small-list-1KiB-c1.log",
+  "parameters": {
+    "batch": "1",
+    "bucket": "s3-bench-warp",
+    "concurrent": "1",
+    "duration": "30s",
+    "endpoint": "versitygw:7070",
+    "extra_args": [],
+    "objects": "1000",
+    "op": "list",
+    "size": "1KiB"
+  },
+  "scenario": "list-small",
+  "started_at": "2026-12-06T18:46:58.347025+00:00",
+  "status": "completed"
+}

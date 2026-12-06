@@ -1,0 +1,13 @@
+ Container s3-bench-warp-run-5bfd12bf3a8c Creating 
+ Container s3-bench-warp-run-5bfd12bf3a8c Created 
+
+Report: STAT. Concurrency: 1. Ran: 27s
+ * Average: 834.56 obj/s
+ * Reqs: Avg: 1.2ms, 50%: 1.1ms, 90%: 1.5ms, 99%: 2.1ms, Fastest: 0.4ms, Slowest: 7.1ms, StdDev: 0.3ms
+
+Throughput, split into 27 x 1s:
+ * Fastest: 983.70 obj/s
+ * 50% Median: 863.73 obj/s
+ * Slowest: 606.72 obj/s
+
+

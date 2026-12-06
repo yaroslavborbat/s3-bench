@@ -1,0 +1,5 @@
+.env
+.idea/
+_out/
+**/__pycache__/
+**/*.pyc

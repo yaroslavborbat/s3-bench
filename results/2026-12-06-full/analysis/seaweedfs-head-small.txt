@@ -1,0 +1,13 @@
+
+
+Report: STAT (25129 reqs). Ran Duration: 27s, starting 18:37:08 UTC
+ * Objects per request: 1. Concurrency: 1.
+ * Average: 834.56 obj/s (27s)
+ * Reqs: Avg: 1.2ms, 50%: 1.1ms, 90%: 1.5ms, 99%: 2.1ms, Fastest: 0.4ms, Slowest: 7.1ms, StdDev: 0.3ms
+
+Throughput, split into 27 x 1s:
+ * Fastest: 983.70 obj/s (1s, starting 18:37:08 UTC)
+ * 50% Median: 863.73 obj/s (1s, starting 18:37:21 UTC)
+ * Slowest: 606.72 obj/s (1s, starting 18:37:11 UTC)
+
+

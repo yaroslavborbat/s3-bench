@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/minio-put-large-put-16MiB-c1.json.zst"
+  ],
+  "backend": "minio",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T18:51:42.374529+00:00",
+  "log": "logs/minio-put-large-put-16MiB-c1.log",
+  "parameters": {
+    "batch": "1",
+    "bucket": "s3-bench-warp",
+    "concurrent": "1",
+    "duration": "30s",
+    "endpoint": "minio:9000",
+    "extra_args": [],
+    "objects": "0",
+    "op": "put",
+    "size": "16MiB"
+  },
+  "scenario": "put-large",
+  "started_at": "2026-12-06T18:51:08.112276+00:00",
+  "status": "completed"
+}

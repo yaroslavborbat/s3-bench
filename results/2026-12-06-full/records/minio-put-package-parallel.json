@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/minio-put-package-parallel-put-1MiB-c8.json.zst"
+  ],
+  "backend": "minio",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T18:52:58.961357+00:00",
+  "log": "logs/minio-put-package-parallel-put-1MiB-c8.log",
+  "parameters": {
+    "batch": "1",
+    "bucket": "s3-bench-warp",
+    "concurrent": "8",
+    "duration": "30s",
+    "endpoint": "minio:9000",
+    "extra_args": [],
+    "objects": "0",
+    "op": "put",
+    "size": "1MiB"
+  },
+  "scenario": "put-package-parallel",
+  "started_at": "2026-12-06T18:52:22.893775+00:00",
+  "status": "completed"
+}

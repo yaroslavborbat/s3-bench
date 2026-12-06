@@ -1,0 +1,13 @@
+ Container s3-bench-warp-run-661140993ec2 Creating 
+ Container s3-bench-warp-run-661140993ec2 Created 
+
+Report: DELETE. Concurrency: 1. Ran: 3s
+ * Average: 807.77 obj/s
+ * Reqs: Avg: 1.2ms, 50%: 1.2ms, 90%: 1.5ms, 99%: 2.0ms, Fastest: 0.7ms, Slowest: 4.1ms, StdDev: 0.2ms
+
+Throughput, split into 3 x 1s:
+ * Fastest: 861.02 obj/s
+ * 50% Median: 861.02 obj/s
+ * Slowest: 771.64 obj/s
+
+

@@ -1,0 +1,15 @@
+# name                  operation  size   concurrent  duration  objects  batch
+  put-tiny              put        256B   1           30s       0        1
+  put-small             put        4KiB   1           30s       0        1
+  put-package           put        1MiB   1           30s       0        1
+  put-large             put        16MiB  1           30s       0        1
+  put-small-parallel    put        4KiB   8           30s       0        1
+  put-package-parallel  put        1MiB   8           30s       0        1
+  get-small             get        4KiB   1           30s       1000     1
+  get-package           get        1MiB   1           30s       256      1
+  get-large             get        16MiB  1           30s       32       1
+  head-small            stat       1KiB   1           30s       1000     1
+  list-small            list       1KiB   1           30s       1000     1
+  delete-single         delete     1KiB   1           30s       5000     1
+  delete-batch          delete     1KiB   1           30s       10000    100
+  mixed-package         mixed      1MiB   8           30s       256      1

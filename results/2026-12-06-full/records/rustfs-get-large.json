@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/rustfs-get-large-get-16MiB-c1.json.zst"
+  ],
+  "backend": "rustfs",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T18:10:30.120396+00:00",
+  "log": "logs/rustfs-get-large-get-16MiB-c1.log",
+  "parameters": {
+    "batch": "1",
+    "bucket": "s3-bench-warp",
+    "concurrent": "1",
+    "duration": "30s",
+    "endpoint": "rustfs:9000",
+    "extra_args": [],
+    "objects": "32",
+    "op": "get",
+    "size": "16MiB"
+  },
+  "scenario": "get-large",
+  "started_at": "2026-12-06T18:09:47.540675+00:00",
+  "status": "completed"
+}

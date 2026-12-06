@@ -1,0 +1,17 @@
+services:
+  versitygw:
+    image: ${VERSITYGW_IMAGE:?}
+    profiles: [versitygw]
+    labels:
+      io.s3-bench.backend: "true"
+    command: ["--port", ":7070", "posix", "/data"]
+    environment:
+      ROOT_ACCESS_KEY: ${S3_ACCESS_KEY:-bench-access}
+      ROOT_SECRET_KEY: ${S3_SECRET_KEY:-bench-secret-key}
+    ports:
+      - "127.0.0.1:${VERSITYGW_PORT:-17070}:7070"
+    volumes:
+      - versitygw-data:/data
+
+volumes:
+  versitygw-data:

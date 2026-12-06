@@ -1,0 +1,13 @@
+ Container s3-bench-warp-run-df91b520ea21 Creating 
+ Container s3-bench-warp-run-df91b520ea21 Created 
+
+Report: PUT. Concurrency: 8. Ran: 27s
+ * Average: 9.38 MiB/s, 2401.29 obj/s
+ * Reqs: Avg: 3.3ms, 50%: 3.0ms, 90%: 4.5ms, 99%: 8.1ms, Fastest: 1.6ms, Slowest: 27.5ms, StdDev: 1.2ms
+
+Throughput, split into 27 x 1s:
+ * Fastest: 10.7MiB/s, 2729.02 obj/s
+ * 50% Median: 10.0MiB/s, 2550.63 obj/s
+ * Slowest: 5.1MiB/s, 1292.97 obj/s
+
+

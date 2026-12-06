@@ -1,0 +1,518 @@
+{
+  "backends": [
+    "rustfs",
+    "seaweedfs",
+    "versitygw",
+    "minio"
+  ],
+  "configured_versions": {
+    "minio": {
+      "build": {
+        "dockerfile": "minio/Dockerfile",
+        "dockerfile_sha256": "18a2ff9ecfc9c624765ec3d618d2085a17622712010ef2855412ce49c5718fb0"
+      },
+      "image": null
+    },
+    "reporter": {
+      "build": {
+        "dockerfile": "tools/report.Dockerfile",
+        "dockerfile_sha256": "04c2810f7f24973bb1f250f7c54196b4f3f8d512fbdeb04ec5930ae13aaa09c4"
+      },
+      "image": null
+    },
+    "rustfs": {
+      "build": null,
+      "image": "rustfs/rustfs@sha256:69bd3c4d8d79b74723bfd68c9fbd9085155d4d4b44a5a136d87502f3075cc68c"
+    },
+    "seaweedfs": {
+      "build": null,
+      "image": "chrislusf/seaweedfs@sha256:01e431db4f26c46be5c9a038e52931e7a067066b4d1fa3cbf08f720481f8466d"
+    },
+    "versitygw": {
+      "build": null,
+      "image": "versity/versitygw@sha256:8319a530d08d537426e2f855bae5280709795dc73a3f0c347973ef915d6343c5"
+    },
+    "warp": {
+      "build": null,
+      "client_settings": {
+        "WARP_REGION": "us-east-1",
+        "WARP_TLS": "false"
+      },
+      "image": "minio/warp@sha256:72ae1b02216b51bd102b73a6923b597c092a5acc7a655c936c2f31bee897a7c5"
+    }
+  },
+  "created_at": "2026-12-06T17:51:59.649264+00:00",
+  "environment": {
+    "architecture": "x86_64",
+    "captured_at": "2026-12-06T17:51:59.813280+00:00",
+    "compose_version": "5.6.1",
+    "cpu_model": "12th Gen Intel(R) Core(TM) i7-12700H",
+    "docker_version": "29.9.2",
+    "git_commit": null,
+    "git_dirty": true,
+    "kernel": "7.2.13-200.fc44.x86_64",
+    "logical_cpus": 20,
+    "memory_bytes": 24962793472,
+    "os": "Linux",
+    "storage_notes": "Unknown: physical disk layout, cache state, fsync guarantees and background load were not captured.",
+    "timing": "before_run"
+  },
+  "expected": [
+    {
+      "backend": "rustfs",
+      "scenario": "put-tiny"
+    },
+    {
+      "backend": "rustfs",
+      "scenario": "put-small"
+    },
+    {
+      "backend": "rustfs",
+      "scenario": "put-package"
+    },
+    {
+      "backend": "rustfs",
+      "scenario": "put-large"
+    },
+    {
+      "backend": "rustfs",
+      "scenario": "put-small-parallel"
+    },
+    {
+      "backend": "rustfs",
+      "scenario": "put-package-parallel"
+    },
+    {
+      "backend": "rustfs",
+      "scenario": "get-small"
+    },
+    {
+      "backend": "rustfs",
+      "scenario": "get-package"
+    },
+    {
+      "backend": "rustfs",
+      "scenario": "get-large"
+    },
+    {
+      "backend": "rustfs",
+      "scenario": "head-small"
+    },
+    {
+      "backend": "rustfs",
+      "scenario": "list-small"
+    },
+    {
+      "backend": "rustfs",
+      "scenario": "delete-single"
+    },
+    {
+      "backend": "rustfs",
+      "scenario": "delete-batch"
+    },
+    {
+      "backend": "rustfs",
+      "scenario": "mixed-package"
+    },
+    {
+      "backend": "seaweedfs",
+      "scenario": "put-tiny"
+    },
+    {
+      "backend": "seaweedfs",
+      "scenario": "put-small"
+    },
+    {
+      "backend": "seaweedfs",
+      "scenario": "put-package"
+    },
+    {
+      "backend": "seaweedfs",
+      "scenario": "put-large"
+    },
+    {
+      "backend": "seaweedfs",
+      "scenario": "put-small-parallel"
+    },
+    {
+      "backend": "seaweedfs",
+      "scenario": "put-package-parallel"
+    },
+    {
+      "backend": "seaweedfs",
+      "scenario": "get-small"
+    },
+    {
+      "backend": "seaweedfs",
+      "scenario": "get-package"
+    },
+    {
+      "backend": "seaweedfs",
+      "scenario": "get-large"
+    },
+    {
+      "backend": "seaweedfs",
+      "scenario": "head-small"
+    },
+    {
+      "backend": "seaweedfs",
+      "scenario": "list-small"
+    },
+    {
+      "backend": "seaweedfs",
+      "scenario": "delete-single"
+    },
+    {
+      "backend": "seaweedfs",
+      "scenario": "delete-batch"
+    },
+    {
+      "backend": "seaweedfs",
+      "scenario": "mixed-package"
+    },
+    {
+      "backend": "versitygw",
+      "scenario": "put-tiny"
+    },
+    {
+      "backend": "versitygw",
+      "scenario": "put-small"
+    },
+    {
+      "backend": "versitygw",
+      "scenario": "put-package"
+    },
+    {
+      "backend": "versitygw",
+      "scenario": "put-large"
+    },
+    {
+      "backend": "versitygw",
+      "scenario": "put-small-parallel"
+    },
+    {
+      "backend": "versitygw",
+      "scenario": "put-package-parallel"
+    },
+    {
+      "backend": "versitygw",
+      "scenario": "get-small"
+    },
+    {
+      "backend": "versitygw",
+      "scenario": "get-package"
+    },
+    {
+      "backend": "versitygw",
+      "scenario": "get-large"
+    },
+    {
+      "backend": "versitygw",
+      "scenario": "head-small"
+    },
+    {
+      "backend": "versitygw",
+      "scenario": "list-small"
+    },
+    {
+      "backend": "versitygw",
+      "scenario": "delete-single"
+    },
+    {
+      "backend": "versitygw",
+      "scenario": "delete-batch"
+    },
+    {
+      "backend": "versitygw",
+      "scenario": "mixed-package"
+    },
+    {
+      "backend": "minio",
+      "scenario": "put-tiny"
+    },
+    {
+      "backend": "minio",
+      "scenario": "put-small"
+    },
+    {
+      "backend": "minio",
+      "scenario": "put-package"
+    },
+    {
+      "backend": "minio",
+      "scenario": "put-large"
+    },
+    {
+      "backend": "minio",
+      "scenario": "put-small-parallel"
+    },
+    {
+      "backend": "minio",
+      "scenario": "put-package-parallel"
+    },
+    {
+      "backend": "minio",
+      "scenario": "get-small"
+    },
+    {
+      "backend": "minio",
+      "scenario": "get-package"
+    },
+    {
+      "backend": "minio",
+      "scenario": "get-large"
+    },
+    {
+      "backend": "minio",
+      "scenario": "head-small"
+    },
+    {
+      "backend": "minio",
+      "scenario": "list-small"
+    },
+    {
+      "backend": "minio",
+      "scenario": "delete-single"
+    },
+    {
+      "backend": "minio",
+      "scenario": "delete-batch"
+    },
+    {
+      "backend": "minio",
+      "scenario": "mixed-package"
+    }
+  ],
+  "observed_backends": {
+    "minio": {
+      "image_id": "sha256:ff3f1efc21e9ec63490f5a3416ca262e21cf39006d5e00e9bb07e9889f06d910",
+      "image_reference": "s3-bench-minio",
+      "memory_limit_bytes": 0,
+      "mounts": [
+        {
+          "destination": "/data",
+          "type": "volume",
+          "volume_name": "s3-bench_minio-data"
+        }
+      ],
+      "nano_cpus": 0,
+      "oci_labels": {},
+      "repo_digests": [],
+      "status": "observed",
+      "storage_driver": "overlay2"
+    },
+    "rustfs": {
+      "image_id": "sha256:4e6d414b92e62aa96a4a1b7bbe7e2f147f661ea23ffc11b3faef7e2c69a97b2e",
+      "image_reference": "rustfs/rustfs@sha256:69bd3c4d8d79b74723bfd68c9fbd9085155d4d4b44a5a136d87502f3075cc68c",
+      "memory_limit_bytes": 0,
+      "mounts": [
+        {
+          "destination": "/data",
+          "type": "volume",
+          "volume_name": "s3-bench_rustfs-data"
+        }
+      ],
+      "nano_cpus": 0,
+      "oci_labels": {},
+      "repo_digests": [
+        "rustfs/rustfs@sha256:69bd3c4d8d79b74723bfd68c9fbd9085155d4d4b44a5a136d87502f3075cc68c"
+      ],
+      "status": "observed",
+      "storage_driver": "overlay2"
+    },
+    "seaweedfs": {
+      "image_id": "sha256:582faf4c14c7fa4e8a04b3f69e587f55fb6994b245fac9be47d669f126d587ef",
+      "image_reference": "chrislusf/seaweedfs@sha256:01e431db4f26c46be5c9a038e52931e7a067066b4d1fa3cbf08f720481f8466d",
+      "memory_limit_bytes": 0,
+      "mounts": [
+        {
+          "destination": "/data",
+          "type": "volume",
+          "volume_name": "s3-bench_seaweedfs-data"
+        }
+      ],
+      "nano_cpus": 0,
+      "oci_labels": {
+        "org.opencontainers.image.created": "2026-11-30T05:40:18.238Z",
+        "org.opencontainers.image.revision": "604d3910123912cf3e0e4208b0bd38f117373fa7",
+        "org.opencontainers.image.source": "https://github.com/seaweedfs/seaweedfs",
+        "org.opencontainers.image.version": "4.56"
+      },
+      "repo_digests": [
+        "chrislusf/seaweedfs@sha256:01e431db4f26c46be5c9a038e52931e7a067066b4d1fa3cbf08f720481f8466d"
+      ],
+      "status": "observed",
+      "storage_driver": "overlay2"
+    },
+    "versitygw": {
+      "image_id": "sha256:6863318fd8237af25425fbaf7f5a3aafcb724208e1e510065edb07353f4a4395",
+      "image_reference": "versity/versitygw@sha256:8319a530d08d537426e2f855bae5280709795dc73a3f0c347973ef915d6343c5",
+      "memory_limit_bytes": 0,
+      "mounts": [
+        {
+          "destination": "/data",
+          "type": "volume",
+          "volume_name": "s3-bench_versitygw-data"
+        }
+      ],
+      "nano_cpus": 0,
+      "oci_labels": {
+        "org.opencontainers.image.created": "2026-11-10T09:23:40.224Z",
+        "org.opencontainers.image.revision": "e42ae7ab8107201e64e52ee024824e8cab3683b3",
+        "org.opencontainers.image.source": "https://github.com/versity/versitygw",
+        "org.opencontainers.image.version": "v1.11.0"
+      },
+      "repo_digests": [
+        "versity/versitygw@sha256:8319a530d08d537426e2f855bae5280709795dc73a3f0c347973ef915d6343c5"
+      ],
+      "status": "observed",
+      "storage_driver": "overlay2"
+    }
+  },
+  "observed_tools": {
+    "warp": {
+      "image_id": "sha256:75b78afbd689f2e154ddad422ae46e5ffc896ef2fe37a216d7fec4a12fb49ed0",
+      "image_reference": "minio/warp@sha256:72ae1b02216b51bd102b73a6923b597c092a5acc7a655c936c2f31bee897a7c5",
+      "observation": "Configured client image inspected; no tool container was executed.",
+      "oci_labels": {},
+      "repo_digests": [
+        "minio/warp@sha256:72ae1b02216b51bd102b73a6923b597c092a5acc7a655c936c2f31bee897a7c5"
+      ],
+      "status": "observed"
+    }
+  },
+  "origin": {
+    "note": "Environment observed before execution; no credentials captured.",
+    "type": "native"
+  },
+  "run_id": "2026-12-06T175159.6-c64a1c",
+  "scenarios": [
+    {
+      "batch": 1,
+      "concurrency": 1,
+      "duration": "30s",
+      "name": "put-tiny",
+      "objects": 0,
+      "op": "put",
+      "size": "256B"
+    },
+    {
+      "batch": 1,
+      "concurrency": 1,
+      "duration": "30s",
+      "name": "put-small",
+      "objects": 0,
+      "op": "put",
+      "size": "4KiB"
+    },
+    {
+      "batch": 1,
+      "concurrency": 1,
+      "duration": "30s",
+      "name": "put-package",
+      "objects": 0,
+      "op": "put",
+      "size": "1MiB"
+    },
+    {
+      "batch": 1,
+      "concurrency": 1,
+      "duration": "30s",
+      "name": "put-large",
+      "objects": 0,
+      "op": "put",
+      "size": "16MiB"
+    },
+    {
+      "batch": 1,
+      "concurrency": 8,
+      "duration": "30s",
+      "name": "put-small-parallel",
+      "objects": 0,
+      "op": "put",
+      "size": "4KiB"
+    },
+    {
+      "batch": 1,
+      "concurrency": 8,
+      "duration": "30s",
+      "name": "put-package-parallel",
+      "objects": 0,
+      "op": "put",
+      "size": "1MiB"
+    },
+    {
+      "batch": 1,
+      "concurrency": 1,
+      "duration": "30s",
+      "name": "get-small",
+      "objects": 1000,
+      "op": "get",
+      "size": "4KiB"
+    },
+    {
+      "batch": 1,
+      "concurrency": 1,
+      "duration": "30s",
+      "name": "get-package",
+      "objects": 256,
+      "op": "get",
+      "size": "1MiB"
+    },
+    {
+      "batch": 1,
+      "concurrency": 1,
+      "duration": "30s",
+      "name": "get-large",
+      "objects": 32,
+      "op": "get",
+      "size": "16MiB"
+    },
+    {
+      "batch": 1,
+      "concurrency": 1,
+      "duration": "30s",
+      "name": "head-small",
+      "objects": 1000,
+      "op": "stat",
+      "size": "1KiB"
+    },
+    {
+      "batch": 1,
+      "concurrency": 1,
+      "duration": "30s",
+      "name": "list-small",
+      "objects": 1000,
+      "op": "list",
+      "size": "1KiB"
+    },
+    {
+      "batch": 1,
+      "concurrency": 1,
+      "duration": "30s",
+      "name": "delete-single",
+      "objects": 5000,
+      "op": "delete",
+      "size": "1KiB"
+    },
+    {
+      "batch": 100,
+      "concurrency": 1,
+      "duration": "30s",
+      "name": "delete-batch",
+      "objects": 10000,
+      "op": "delete",
+      "size": "1KiB"
+    },
+    {
+      "batch": 1,
+      "concurrency": 8,
+      "duration": "30s",
+      "name": "mixed-package",
+      "objects": 256,
+      "op": "mixed",
+      "size": "1MiB"
+    }
+  ],
+  "schema_version": 1
+}

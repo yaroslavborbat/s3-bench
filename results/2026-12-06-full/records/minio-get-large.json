@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/minio-get-large-get-16MiB-c1.json.zst"
+  ],
+  "backend": "minio",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T18:55:08.925142+00:00",
+  "log": "logs/minio-get-large-get-16MiB-c1.log",
+  "parameters": {
+    "batch": "1",
+    "bucket": "s3-bench-warp",
+    "concurrent": "1",
+    "duration": "30s",
+    "endpoint": "minio:9000",
+    "extra_args": [],
+    "objects": "32",
+    "op": "get",
+    "size": "16MiB"
+  },
+  "scenario": "get-large",
+  "started_at": "2026-12-06T18:54:29.839411+00:00",
+  "status": "completed"
+}

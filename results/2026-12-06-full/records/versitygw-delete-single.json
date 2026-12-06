@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/versitygw-delete-single-delete-1KiB-c1.json.zst"
+  ],
+  "backend": "versitygw",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T18:48:16.909409+00:00",
+  "log": "logs/versitygw-delete-single-delete-1KiB-c1.log",
+  "parameters": {
+    "batch": "1",
+    "bucket": "s3-bench-warp",
+    "concurrent": "1",
+    "duration": "30s",
+    "endpoint": "versitygw:7070",
+    "extra_args": [],
+    "objects": "5000",
+    "op": "delete",
+    "size": "1KiB"
+  },
+  "scenario": "delete-single",
+  "started_at": "2026-12-06T18:47:40.609883+00:00",
+  "status": "completed"
+}

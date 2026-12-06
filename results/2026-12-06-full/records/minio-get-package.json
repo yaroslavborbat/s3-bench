@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/minio-get-package-get-1MiB-c1.json.zst"
+  ],
+  "backend": "minio",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T18:54:29.671952+00:00",
+  "log": "logs/minio-get-package-get-1MiB-c1.log",
+  "parameters": {
+    "batch": "1",
+    "bucket": "s3-bench-warp",
+    "concurrent": "1",
+    "duration": "30s",
+    "endpoint": "minio:9000",
+    "extra_args": [],
+    "objects": "256",
+    "op": "get",
+    "size": "1MiB"
+  },
+  "scenario": "get-package",
+  "started_at": "2026-12-06T18:53:44.017722+00:00",
+  "status": "completed"
+}

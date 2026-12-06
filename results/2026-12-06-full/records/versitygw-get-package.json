@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/versitygw-get-package-get-1MiB-c1.json.zst"
+  ],
+  "backend": "versitygw",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T18:45:35.556115+00:00",
+  "log": "logs/versitygw-get-package-get-1MiB-c1.log",
+  "parameters": {
+    "batch": "1",
+    "bucket": "s3-bench-warp",
+    "concurrent": "1",
+    "duration": "30s",
+    "endpoint": "versitygw:7070",
+    "extra_args": [],
+    "objects": "256",
+    "op": "get",
+    "size": "1MiB"
+  },
+  "scenario": "get-package",
+  "started_at": "2026-12-06T18:44:55.237339+00:00",
+  "status": "completed"
+}

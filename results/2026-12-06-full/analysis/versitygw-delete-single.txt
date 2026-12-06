@@ -1,0 +1,13 @@
+
+
+Report: DELETE (5000 reqs). Ran Duration: 11s, starting 18:48:04 UTC
+ * Objects per request: 1. Concurrency: 1.
+ * Average: 335.52 obj/s (11s)
+ * Reqs: Avg: 2.8ms, 50%: 2.5ms, 90%: 4.0ms, 99%: 6.3ms, Fastest: 1.2ms, Slowest: 16.4ms, StdDev: 1.0ms
+
+Throughput, split into 11 x 1s:
+ * Fastest: 410.70 obj/s (1s, starting 18:48:06 UTC)
+ * 50% Median: 360.64 obj/s (1s, starting 18:48:02 UTC)
+ * Slowest: 214.15 obj/s (1s, starting 18:48:04 UTC)
+
+

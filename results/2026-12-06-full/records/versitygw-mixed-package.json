@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/versitygw-mixed-package-mixed-1MiB-c8.json.zst"
+  ],
+  "backend": "versitygw",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T18:49:23.036229+00:00",
+  "log": "logs/versitygw-mixed-package-mixed-1MiB-c8.log",
+  "parameters": {
+    "batch": "1",
+    "bucket": "s3-bench-warp",
+    "concurrent": "8",
+    "duration": "30s",
+    "endpoint": "versitygw:7070",
+    "extra_args": [],
+    "objects": "256",
+    "op": "mixed",
+    "size": "1MiB"
+  },
+  "scenario": "mixed-package",
+  "started_at": "2026-12-06T18:48:47.751439+00:00",
+  "status": "completed"
+}

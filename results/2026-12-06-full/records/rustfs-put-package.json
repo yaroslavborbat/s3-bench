@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/rustfs-put-package-put-1MiB-c1.json.zst"
+  ],
+  "backend": "rustfs",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T18:02:35.814289+00:00",
+  "log": "logs/rustfs-put-package-put-1MiB-c1.log",
+  "parameters": {
+    "batch": "1",
+    "bucket": "s3-bench-warp",
+    "concurrent": "1",
+    "duration": "30s",
+    "endpoint": "rustfs:9000",
+    "extra_args": [],
+    "objects": "0",
+    "op": "put",
+    "size": "1MiB"
+  },
+  "scenario": "put-package",
+  "started_at": "2026-12-06T18:01:48.480590+00:00",
+  "status": "completed"
+}

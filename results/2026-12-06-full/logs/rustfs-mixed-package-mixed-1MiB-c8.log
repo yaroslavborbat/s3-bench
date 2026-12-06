@@ -1,0 +1,57 @@
+ Container s3-bench-warp-run-2ccabfb05696 Creating 
+ Container s3-bench-warp-run-2ccabfb05696 Created 
+
+Report: DELETE. Concurrency: 8. Ran: 27s
+ * Average: 23.65 obj/s
+ * Reqs: Avg: 187.6ms, 50%: 185.7ms, 90%: 210.9ms, 99%: 241.5ms, Fastest: 152.8ms, Slowest: 279.8ms, StdDev: 17.0ms
+
+Throughput, split into 27 x 1s:
+ * Fastest: 28.25 obj/s
+ * 50% Median: 24.42 obj/s
+ * Slowest: 17.92 obj/s
+
+──────────────────────────────────
+
+Report: GET. Concurrency: 8. Ran: 27s
+ * Average: 107.21 MiB/s, 107.21 obj/s
+ * Reqs: Avg: 6.1ms, 50%: 5.8ms, 90%: 7.8ms, 99%: 11.1ms, Fastest: 3.8ms, Slowest: 28.9ms, StdDev: 1.4ms
+ * TTFB: Avg: 5ms, Best: 3ms, 25th: 4ms, Median: 5ms, 75th: 5ms, 90th: 6ms, 99th: 9ms, Worst: 20ms StdDev: 1ms
+
+Throughput, split into 27 x 1s:
+ * Fastest: 132.6MiB/s, 132.61 obj/s
+ * 50% Median: 107.6MiB/s, 107.59 obj/s
+ * Slowest: 80.9MiB/s, 80.93 obj/s
+
+──────────────────────────────────
+
+Report: PUT. Concurrency: 8. Ran: 27s
+ * Average: 35.87 MiB/s, 35.87 obj/s
+ * Reqs: Avg: 75.2ms, 50%: 75.0ms, 90%: 86.7ms, 99%: 113.9ms, Fastest: 50.2ms, Slowest: 180.0ms, StdDev: 10.3ms
+
+Throughput, split into 27 x 1s:
+ * Fastest: 44.9MiB/s, 44.88 obj/s
+ * 50% Median: 36.2MiB/s, 36.24 obj/s
+ * Slowest: 26.7MiB/s, 26.74 obj/s
+
+──────────────────────────────────
+
+Report: STAT. Concurrency: 8. Ran: 27s
+ * Average: 71.78 obj/s
+ * Reqs: Avg: 1.2ms, 50%: 1.2ms, 90%: 1.6ms, 99%: 2.8ms, Fastest: 0.5ms, Slowest: 17.8ms, StdDev: 0.5ms
+
+Throughput, split into 27 x 1s:
+ * Fastest: 93.00 obj/s
+ * 50% Median: 75.00 obj/s
+ * Slowest: 47.00 obj/s
+
+
+──────────────────────────────────
+
+Report: Total. Concurrency: 8. Ran: 27s
+ * Average: 143.08 MiB/s, 238.51 obj/s
+
+Throughput, split into 27 x 1s:
+ * Fastest: 173.6MiB/s, 288.82 obj/s
+ * 50% Median: 141.4MiB/s, 244.64 obj/s
+ * Slowest: 116.4MiB/s, 187.11 obj/s
+

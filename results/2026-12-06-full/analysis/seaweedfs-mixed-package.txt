@@ -1,0 +1,61 @@
+
+
+Report: DELETE (2667 reqs). Ran Duration: 27s, starting 18:40:02 UTC
+ * Objects per request: 1. Concurrency: 8.
+ * Average: 89.00 obj/s (27s)
+ * Reqs: Avg: 2.3ms, 50%: 2.1ms, 90%: 2.8ms, 99%: 5.8ms, Fastest: 1.3ms, Slowest: 13.1ms, StdDev: 0.9ms
+
+Throughput, split into 27 x 1s:
+ * Fastest: 100.00 obj/s (1s, starting 18:40:00 UTC)
+ * 50% Median: 90.00 obj/s (1s, starting 18:40:15 UTC)
+ * Slowest: 69.00 obj/s (1s, starting 18:40:08 UTC)
+
+──────────────────────────────────
+
+Report: GET (12016 reqs). Ran Duration: 27s, starting 18:40:02 UTC
+ * Objects per request: 1. Size: 1048576 bytes. Concurrency: 8.
+ * Average: 400.26 MiB/s, 400.26 obj/s (27s)
+ * Reqs: Avg: 6.8ms, 50%: 6.6ms, 90%: 8.5ms, 99%: 11.6ms, Fastest: 3.7ms, Slowest: 37.9ms, StdDev: 1.5ms
+ * TTFB: Avg: 5ms, Best: 3ms, 25th: 5ms, Median: 5ms, 75th: 6ms, 90th: 7ms, 99th: 10ms, Worst: 36ms StdDev: 1ms
+
+Throughput, split into 27 x 1s:
+ * Fastest: 445.7MiB/s, 445.67 obj/s (1s, starting 18:40:04 UTC)
+ * 50% Median: 398.9MiB/s, 398.87 obj/s (1s, starting 18:40:16 UTC)
+ * Slowest: 323.2MiB/s, 323.18 obj/s (1s, starting 18:40:08 UTC)
+
+──────────────────────────────────
+
+Report: PUT (4010 reqs). Ran Duration: 27s, starting 18:40:02 UTC
+ * Objects per request: 1. Size: 1048576 bytes. Concurrency: 8.
+ * Average: 133.55 MiB/s, 133.55 obj/s (27s)
+ * Reqs: Avg: 34.3ms, 50%: 33.7ms, 90%: 38.1ms, 99%: 45.9ms, Fastest: 27.6ms, Slowest: 83.6ms, StdDev: 3.3ms
+
+Throughput, split into 27 x 1s:
+ * Fastest: 148.2MiB/s, 148.19 obj/s (1s, starting 18:40:01 UTC)
+ * 50% Median: 134.2MiB/s, 134.22 obj/s (1s, starting 18:40:12 UTC)
+ * Slowest: 105.7MiB/s, 105.74 obj/s (1s, starting 18:40:08 UTC)
+
+──────────────────────────────────
+
+Report: STAT (8016 reqs). Ran Duration: 27s, starting 18:40:02 UTC
+ * Objects per request: 1. Concurrency: 8.
+ * Average: 266.74 obj/s (27s)
+ * Reqs: Avg: 2.0ms, 50%: 1.9ms, 90%: 2.5ms, 99%: 4.9ms, Fastest: 1.2ms, Slowest: 18.3ms, StdDev: 0.6ms
+
+Throughput, split into 27 x 1s:
+ * Fastest: 299.62 obj/s (1s, starting 18:40:04 UTC)
+ * 50% Median: 267.00 obj/s (1s, starting 18:40:16 UTC)
+ * Slowest: 212.14 obj/s (1s, starting 18:40:08 UTC)
+
+
+──────────────────────────────────
+
+Report: Total (26709 reqs). Ran Duration: 27s, starting 18:40:02 UTC
+ * Objects per request: 1. Size: 629169 bytes. Concurrency: 8.
+ * Average: 533.81 MiB/s, 889.56 obj/s (27s)
+
+Throughput, split into 27 x 1s:
+ * Fastest: 593.7MiB/s, 992.96 obj/s (1s, starting 18:40:04 UTC)
+ * 50% Median: 531.2MiB/s, 887.47 obj/s (1s, starting 18:40:16 UTC)
+ * Slowest: 428.9MiB/s, 710.06 obj/s (1s, starting 18:40:08 UTC)
+

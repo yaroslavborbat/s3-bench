@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/rustfs-delete-batch-delete-1KiB-c1.json.zst"
+  ],
+  "backend": "rustfs",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T18:28:08.551569+00:00",
+  "log": "logs/rustfs-delete-batch-delete-1KiB-c1.log",
+  "parameters": {
+    "batch": "100",
+    "bucket": "s3-bench-warp",
+    "concurrent": "1",
+    "duration": "30s",
+    "endpoint": "rustfs:9000",
+    "extra_args": [],
+    "objects": "10000",
+    "op": "delete",
+    "size": "1KiB"
+  },
+  "scenario": "delete-batch",
+  "started_at": "2026-12-06T18:18:26.948335+00:00",
+  "status": "completed"
+}

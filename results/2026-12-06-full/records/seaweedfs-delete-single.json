@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/seaweedfs-delete-single-delete-1KiB-c1.json.zst"
+  ],
+  "backend": "seaweedfs",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T18:38:55.489125+00:00",
+  "log": "logs/seaweedfs-delete-single-delete-1KiB-c1.log",
+  "parameters": {
+    "batch": "1",
+    "bucket": "s3-bench-warp",
+    "concurrent": "1",
+    "duration": "30s",
+    "endpoint": "seaweedfs:8333",
+    "extra_args": [],
+    "objects": "5000",
+    "op": "delete",
+    "size": "1KiB"
+  },
+  "scenario": "delete-single",
+  "started_at": "2026-12-06T18:38:18.525843+00:00",
+  "status": "completed"
+}

@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/versitygw-put-small-put-4KiB-c1.json.zst"
+  ],
+  "backend": "versitygw",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T18:41:45.823710+00:00",
+  "log": "logs/versitygw-put-small-put-4KiB-c1.log",
+  "parameters": {
+    "batch": "1",
+    "bucket": "s3-bench-warp",
+    "concurrent": "1",
+    "duration": "30s",
+    "endpoint": "versitygw:7070",
+    "extra_args": [],
+    "objects": "0",
+    "op": "put",
+    "size": "4KiB"
+  },
+  "scenario": "put-small",
+  "started_at": "2026-12-06T18:41:10.065748+00:00",
+  "status": "completed"
+}

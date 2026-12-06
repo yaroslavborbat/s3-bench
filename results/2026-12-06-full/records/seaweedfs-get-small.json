@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/seaweedfs-get-small-get-4KiB-c1.json.zst"
+  ],
+  "backend": "seaweedfs",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T18:35:35.964964+00:00",
+  "log": "logs/seaweedfs-get-small-get-4KiB-c1.log",
+  "parameters": {
+    "batch": "1",
+    "bucket": "s3-bench-warp",
+    "concurrent": "1",
+    "duration": "30s",
+    "endpoint": "seaweedfs:8333",
+    "extra_args": [],
+    "objects": "1000",
+    "op": "get",
+    "size": "4KiB"
+  },
+  "scenario": "get-small",
+  "started_at": "2026-12-06T18:34:55.669656+00:00",
+  "status": "completed"
+}

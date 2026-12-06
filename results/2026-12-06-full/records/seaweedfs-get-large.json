@@ -1,0 +1,23 @@
+{
+  "artifacts": [
+    "warp/seaweedfs-get-large-get-16MiB-c1.json.zst"
+  ],
+  "backend": "seaweedfs",
+  "exit_code": 0,
+  "finished_at": "2026-12-06T18:36:58.477769+00:00",
+  "log": "logs/seaweedfs-get-large-get-16MiB-c1.log",
+  "parameters": {
+    "batch": "1",
+    "bucket": "s3-bench-warp",
+    "concurrent": "1",
+    "duration": "30s",
+    "endpoint": "seaweedfs:8333",
+    "extra_args": [],
+    "objects": "32",
+    "op": "get",
+    "size": "16MiB"
+  },
+  "scenario": "get-large",
+  "started_at": "2026-12-06T18:36:17.560698+00:00",
+  "status": "completed"
+}

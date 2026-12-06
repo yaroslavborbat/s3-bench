@@ -1,0 +1,13 @@
+ Container s3-bench-warp-run-7b4fc150a5d5 Creating 
+ Container s3-bench-warp-run-7b4fc150a5d5 Created 
+
+Report: PUT. Concurrency: 1. Ran: 27s
+ * Average: 1.73 MiB/s, 441.60 obj/s
+ * Reqs: Avg: 2.2ms, 50%: 2.2ms, 90%: 2.6ms, 99%: 3.6ms, Fastest: 1.4ms, Slowest: 23.7ms, StdDev: 0.4ms
+
+Throughput, split into 27 x 1s:
+ * Fastest: 1910.8KiB/s, 477.71 obj/s
+ * 50% Median: 1776.8KiB/s, 444.19 obj/s
+ * Slowest: 1490.6KiB/s, 372.65 obj/s
+
+

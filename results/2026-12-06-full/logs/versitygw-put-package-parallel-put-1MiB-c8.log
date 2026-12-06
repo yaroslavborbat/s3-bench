@@ -1,0 +1,13 @@
+ Container s3-bench-warp-run-0724c949a127 Creating 
+ Container s3-bench-warp-run-0724c949a127 Created 
+
+Report: PUT. Concurrency: 8. Ran: 27s
+ * Average: 507.73 MiB/s, 507.73 obj/s
+ * Reqs: Avg: 15.7ms, 50%: 15.2ms, 90%: 18.8ms, 99%: 22.9ms, Fastest: 11.4ms, Slowest: 42.9ms, StdDev: 2.3ms
+
+Throughput, split into 27 x 1s:
+ * Fastest: 534.9MiB/s, 534.89 obj/s
+ * 50% Median: 510.4MiB/s, 510.45 obj/s
+ * Slowest: 452.4MiB/s, 452.43 obj/s
+
+
